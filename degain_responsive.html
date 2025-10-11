@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            /* CSS Relative Unit 3ta action and body max width and horizontal center align*/
+            border: 1px solid blue;
+            max-width: 1920px;
+            margin: 0 auto;
+        }
+        .container{
+            display: flex;
+            gap: 20px;
+        }
+        .container img{
+            width: 100%;
+            border-radius: 20px;
+        }
+        div h3{
+            color: black;
+            font-size: 40px;
+        }
+        div p{
+            color: green;
+            font-size: 30px;
+        }
+        div button{
+            background-color: tomato;
+            font-size: 18px;
+            padding: 20px 40px;
+            border: 0;
+            border-radius: 8px;
+        }
+        @media screen and (max-width:576px) {
+            .container{
+                flex-direction: column;
+            }
+        }
+        @media screen and (min-width:576px) and (max-width:992px) {
+            
+            .container{
+                flex-direction: column-reverse;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <img src="image/food-img_2.jpg" alt="">
+        </div>
+        <div>
+            <h3>This the new product</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugiat omnis animi dolore repellendus quam quidem reiciendis eveniet, illo praesentium dolorem quo non eos incidunt voluptate doloremque expedita tenetur, voluptas placeat? Consequuntur nesciunt eaque sint, qui veniam pariatur, doloremque nobis deleniti, quasi alias maxime reprehenderit officia animi blanditiis aut quos eius!</p>
+            <button>Clik Me</button>
+        </div>
+    </div>
+    <div class="container">
+        <div>
+            <img src="image/food.jpg" alt="">
+        </div>
+        <div>
+            <h3>This the new product</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugiat omnis animi dolore repellendus quam quidem reiciendis eveniet, illo praesentium dolorem quo non eos incidunt voluptate doloremque expedita tenetur, voluptas placeat? Consequuntur nesciunt eaque sint, qui veniam pariatur, doloremque nobis deleniti, quasi alias maxime reprehenderit officia animi blanditiis aut quos eius!</p>
+            <button>Clik Me</button>
+        </div>
+    </div>
+</body>
+</html>
